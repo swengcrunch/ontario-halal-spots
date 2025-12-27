@@ -1,8 +1,2 @@
-# ontario-halal-spots
-# ontario-halal-spots
-# ontario-halal-spots
-# ontario-halal-spots
-# ontario-halal-spots
-# ontario-halal-spots
-# ontario-halal-spots
-# ontario-halal-spots
+# Ontario-Halal-Spots
+# Ontario-Halal-Spots
